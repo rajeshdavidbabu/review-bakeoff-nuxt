@@ -1,4 +1,6 @@
 > **Code review sandbox.** This repository holds snapshots of [Nuxt](https://github.com/nuxt/nuxt), the open-source Vue framework by the Nuxt team and contributors, used under its MIT licence (see LICENSE). It is not affiliated with or endorsed by the Nuxt project. Please report issues and send contributions upstream, not here.
+>
+> Results and answer key of the code review test: [RESULTS.md](RESULTS.md). Mistakes in the test: https://github.com/rajeshdavidbabu/ledgerlite-demo/issues
 
 <a href="https://nuxt.com"><img width="830" height="213" src="./.github/assets/banner.svg" alt="Nuxt banner"></a>
 
